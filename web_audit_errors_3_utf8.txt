@@ -1,0 +1,19 @@
+﻿  Determinando os projetos a serem restaurados...
+  Todos os projetos est├úo atualizados para restaura├º├úo.
+  AlphaEssence.Domain -> C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Domain\bin\Debug\net8.0\AlphaEssence.Domain.dll
+  AlphaEssence.Application -> C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Application\bin\Debug\net8.0\AlphaEssence.Application.dll
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Services\ApiAuditService.cs(46,22): warning CS8601: Poss├¡vel atribui├º├úo de refer├¬ncia nula. [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Services\ApiAuditService.cs(47,24): warning CS8601: Poss├¡vel atribui├º├úo de refer├¬ncia nula. [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Views\Home\Index.cshtml(249,48): error CS1061: ÔÇÿPainelCategoriaDtoÔÇÖ n├úo cont├®m uma defini├º├úo para "ImagemUrl" e n├úo foi poss├¡vel encontrar nenhum m├®todo de extens├úo "ImagemUrl" que aceite um primeiro argumento do tipo ÔÇÿPainelCategoriaDtoÔÇÖ (voc├¬ est├í se esquecendo de usar uma diretiva ou uma refer├¬ncia de assembly?) [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Views\Home\Index.cshtml(251,28): error CS1061: ÔÇÿPainelCategoriaDtoÔÇÖ n├úo cont├®m uma defini├º├úo para "ImagemUrl" e n├úo foi poss├¡vel encontrar nenhum m├®todo de extens├úo "ImagemUrl" que aceite um primeiro argumento do tipo ÔÇÿPainelCategoriaDtoÔÇÖ (voc├¬ est├í se esquecendo de usar uma diretiva ou uma refer├¬ncia de assembly?) [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+
+FALHA da compila├º├úo.
+
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Services\ApiAuditService.cs(46,22): warning CS8601: Poss├¡vel atribui├º├úo de refer├¬ncia nula. [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Services\ApiAuditService.cs(47,24): warning CS8601: Poss├¡vel atribui├º├úo de refer├¬ncia nula. [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Views\Home\Index.cshtml(249,48): error CS1061: ÔÇÿPainelCategoriaDtoÔÇÖ n├úo cont├®m uma defini├º├úo para "ImagemUrl" e n├úo foi poss├¡vel encontrar nenhum m├®todo de extens├úo "ImagemUrl" que aceite um primeiro argumento do tipo ÔÇÿPainelCategoriaDtoÔÇÖ (voc├¬ est├í se esquecendo de usar uma diretiva ou uma refer├¬ncia de assembly?) [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\Views\Home\Index.cshtml(251,28): error CS1061: ÔÇÿPainelCategoriaDtoÔÇÖ n├úo cont├®m uma defini├º├úo para "ImagemUrl" e n├úo foi poss├¡vel encontrar nenhum m├®todo de extens├úo "ImagemUrl" que aceite um primeiro argumento do tipo ÔÇÿPainelCategoriaDtoÔÇÖ (voc├¬ est├í se esquecendo de usar uma diretiva ou uma refer├¬ncia de assembly?) [C:\Users\mateus.sbraga\source\repos\AlphaEssence\AlphaEssence.Web\AlphaEssence.Web.csproj]
+    2 Aviso(s)
+    2 Erro(s)
+
+Tempo Decorrido 00:00:01.55

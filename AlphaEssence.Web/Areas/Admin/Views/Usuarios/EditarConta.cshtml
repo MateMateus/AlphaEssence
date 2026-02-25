@@ -1,0 +1,21 @@
+﻿@model AlphaEssence.Application.Dtos.PainelUserDto
+@{
+    ViewData["Title"] = "Editar usuário";
+}
+<div class="container py-4">
+    <h2 class="mb-3">Editar usuário</h2>
+    <form asp-action="EditarConta" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="mb-3">
+            <label class="form-label">Nome</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input asp-for="Email" class="form-control" />
+        </div>
+        <!-- Password and Role update removed - use specialized actions -->
+        <button type="submit" class="btn btn-primary">Salvar</button>
+        <a asp-action="Contas" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>
